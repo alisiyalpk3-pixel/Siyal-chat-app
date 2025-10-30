@@ -1,0 +1,5 @@
+{
+  "name": "Siyal chat app",
+  "description": "A real-time chat application powered by the Gemini API, allowing users to have dynamic and intelligent conversations with an AI assistant.",
+  "requestFramePermissions": []
+}
